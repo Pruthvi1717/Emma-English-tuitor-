@@ -1,3 +1,7 @@
+
+
+
+
 # AI Assistant with Voice
 
 ## Prerequisites
@@ -5,7 +9,16 @@
 - Node.js 18+ (Node 20 recommended)
 - npm
 
-## Backend Setup
+# There are two ways to run this project
+
+
+1. Install docker on your platform
+2. get the Dockerfile from the repository 
+3. and follow the Procedure Inside the Dockerfile
+
+# Other Method
+
+# Backend Setup
 
 1. Open terminal in `Backend`.
 2. Install dependencies:
